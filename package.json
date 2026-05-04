@@ -38,8 +38,7 @@
     "vite-plugin-compression": "latest",
     "vitest": "latest",
     "web-vitals": "latest",
-    "zustand": "latest",
-    "zustand/middleware": "latest"
+    "zustand": "latest"
   },
   "devDependencies": {
     "@types/node": "^20.11.18",
