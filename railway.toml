@@ -1,0 +1,6 @@
+[build]
+builder = "nixpacks"
+buildCommand = "cd opener-backend && npm install"
+
+[deploy]
+startCommand = "cd opener-backend && node index.js"

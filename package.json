@@ -26,7 +26,6 @@
     "@vitejs/plugin-react": "latest",
     "clsx": "latest",
     "date-fns": "^4.0.0",
-    "date-fns/locale": "latest",
     "framer-motion": "^11.5.4",
     "idb": "latest",
     "lucide-react": "0.522.0",
